@@ -1,0 +1,14 @@
+ section {
+            border: 2px solid black;
+            text-align: center;
+            background-color: bisque;
+        }
+        h1 {
+            color: purple;
+            background-color: aquamarine;
+            font-size: 30px;
+        }
+        p {
+            color: violet;
+            background-color: purple;
+        }
