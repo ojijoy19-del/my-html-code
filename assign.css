@@ -1,0 +1,25 @@
+th {
+    background-color: violet;
+    color: plum;
+}
+table {
+    width: 100%;
+    text-align: left;
+    border-color: magenta;
+    border-width: 20px;
+}
+td {
+    background-color: magenta;
+}
+li {
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+}
+body {
+    background-color: black;
+}
+footer {
+    text-align: left;
+    background-color: black;
+    color: azure;
+}
